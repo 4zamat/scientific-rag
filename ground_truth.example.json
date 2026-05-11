@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is retrieval-augmented generation?",
+    "expected_answer": "Retrieval-augmented generation (RAG) combines a retrieval step over an external corpus with a generative language model so that responses are grounded in retrieved documents instead of relying solely on the model's parametric memory."
+  },
+  {
+    "question": "Why are large language models prone to hallucinations?",
+    "expected_answer": "LLMs hallucinate because they generate text from statistical patterns in their training data without an internal mechanism to verify factual correctness, especially for facts that are rare, out-of-date, or absent from the training corpus."
+  }
+]
