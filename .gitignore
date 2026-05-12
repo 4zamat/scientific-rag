@@ -34,3 +34,6 @@ evaluation_results.csv
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Slide-generation artifacts
+presentation/preview-*.png
